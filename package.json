@@ -1,0 +1,11 @@
+{
+  "name": "u-azazex-your-cat-s-one-line-review-of-your-life-101bca70",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line to /output/entry.txt: the one-line review your cat would write about your life choices, in the cat's own voice, 199 characters max.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
